@@ -6,6 +6,8 @@ A [Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammar for the [Ste
 
 Stellarium is a free open source planetarium application. Its scripts are evaluated by one of two Qt ECMAScript engines, depending on how Stellarium was built. This parser enables syntax highlighting, code navigation, and other IDE features for Stellarium scripts (`.ssc` and `.inc` files).
 
+The grammar inherits [tree-sitter-javascript](https://github.com/tree-sitter/tree-sitter-javascript) 0.25.0 (`58404d8cf191d69f2674a8fd507bd5776f46cb11`). `grammar.js` and the committed lock are the authored inputs. Generated parser artifacts are produced with Tree-sitter CLI 0.26.3 and are not edited by hand. Modules, JSX, decorators, and `using` are excluded. Parsing another inherited JavaScript family does not make that family a supported Stellarium profile. Upstream MIT terms are in `NOTICE`.
+
 ## Features
 
 - Parse compatibility with all 90 scripts and includes in the pinned Stellarium 26.2 corpus
@@ -61,17 +63,17 @@ parser_config.stellarium = {
 ### Prerequisites
 
 - Node.js
-- tree-sitter CLI: `npm install -g tree-sitter-cli`
+- The pinned Tree-sitter CLI from `package.json` (`tree-sitter-cli` 0.26.3)
 - A C compiler
 
 ### Build
 
 ```bash
-# Install dependencies
-npm install
+# Install the pinned grammar dependency and CLI
+npm ci
 
-# Generate parser
-tree-sitter generate
+# Generate parser from grammar.js. Do not edit src/parser.c by hand.
+npx tree-sitter generate
 
 # Run tests
 tree-sitter test

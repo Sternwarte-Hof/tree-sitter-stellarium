@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-stellarium
-        VERSION "0.1.0"
+        VERSION "0.2.0"
         DESCRIPTION "Parser for Stellarium Scripting Engine"
         HOMEPAGE_URL "https://github.com/fits-ki/tree-sitter-stellarium"
         LANGUAGES C)

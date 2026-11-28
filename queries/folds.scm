@@ -10,6 +10,8 @@
 (method_definition
   body: (statement_block) @fold)
 
+(class_body) @fold
+
 ; Fold control flow blocks
 (if_statement
   consequence: (statement_block) @fold)

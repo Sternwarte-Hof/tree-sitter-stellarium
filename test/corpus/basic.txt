@@ -111,9 +111,10 @@ if (x > 0) {
 
 (program
   (if_statement
-    condition: (binary_expression
-      left: (identifier)
-      right: (number))
+    condition: (parenthesized_expression
+      (binary_expression
+        left: (identifier)
+        right: (number)))
     consequence: (statement_block
       (expression_statement
         (call_expression
@@ -199,9 +200,10 @@ while (x > 0) {
 
 (program
   (while_statement
-    condition: (binary_expression
-      left: (identifier)
-      right: (number))
+    condition: (parenthesized_expression
+      (binary_expression
+        left: (identifier)
+        right: (number)))
     body: (statement_block
       (expression_statement
         (update_expression
@@ -423,7 +425,8 @@ switch (value) {
 
 (program
   (switch_statement
-    value: (identifier)
+    value: (parenthesized_expression
+      (identifier))
     body: (switch_body
       (switch_case
         value: (number)

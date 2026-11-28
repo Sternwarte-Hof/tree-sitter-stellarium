@@ -1,6 +1,6 @@
 LANGUAGE_NAME := tree-sitter-stellarium
 HOMEPAGE_URL := https://github.com/fits-ki/tree-sitter-stellarium
-VERSION := 0.1.0
+VERSION := 0.2.0
 
 # repository
 SRC_DIR := src
